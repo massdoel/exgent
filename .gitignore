@@ -1,4 +1,4 @@
-﻿# Local-only folders
+# Local-only folders
 Compressed/
 Deprecated/
 ExtensionPresentation/
@@ -22,6 +22,7 @@ config.json.bak-*
 
 # Zip files
 *.zip
+!docs/downloads/*.zip
 
 # Local dev / diagnostic tools
 probe.py
