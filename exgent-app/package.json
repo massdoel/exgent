@@ -7,7 +7,10 @@
   "private": true,
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder --win"
+    "dist": "electron-builder --win --linux --mac",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux",
+    "dist:mac": "electron-builder --mac"
   },
   "devDependencies": {
     "electron": "^33.2.0",
@@ -21,6 +24,8 @@
       { "from": "bin", "to": "bin", "filter": ["vscode_mcp.exe"] }
     ],
     "win": { "target": "nsis" },
+    "linux": { "target": ["AppImage", "tar.gz"] },
+    "mac": { "target": ["dmg"] },
     "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
   }
 }

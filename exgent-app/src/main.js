@@ -187,6 +187,7 @@ function layout() {
 function createWindow() {
   win = new BrowserWindow({
     width: 1280, height: 860, title: "Exgent",
+    backgroundColor: "#1b1c1f",
     webPreferences: { preload: path.join(__dirname, "toolbar-preload.js"), contextIsolation: true, nodeIntegration: false, backgroundThrottling: false },
   });
   win.loadFile(path.join(__dirname, "toolbar.html"));
