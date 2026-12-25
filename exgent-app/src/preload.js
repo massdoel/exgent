@@ -97,7 +97,9 @@ if (provider && isTop && location.protocol === "https:") {
   // ---- content scripts (document_idle), same order as manifest.json
   async function inject() {
     const css = read("overlay.css");
+    const geminiCss = read("overlay-neumorphism.css");
     if (css) { try { webFrame.insertCSS(css); } catch {} }
+    if (geminiCss) { try { webFrame.insertCSS(geminiCss); } catch {} }
     for (const rel of ["core/config.js", "core/parser.js", `providers/${provider}.js`, "core/main.js"]) {
       const code = read(rel);
       if (!code) { console.error("[exgent] missing", rel); return; }
