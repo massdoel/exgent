@@ -1,0 +1,183 @@
+/* exgentV3 - Gemini-inspired theme. This file is loaded after overlay.css. */
+:root {
+  --gem-bg: #1b1c1f;
+  --gem-surface: #202124;
+  --gem-surface-2: #292a2d;
+  --gem-text: #e3e3e3;
+  --gem-muted: #c4c7c5;
+  --gem-border: rgba(232, 234, 237, 0.12);
+  --gem-blue: #a8c7fa;
+  --gem-blue-strong: #4285f4;
+  --gem-violet: #c58af9;
+  --gem-green: #81c995;
+  --gem-red: #f28b82;
+  --gem-yellow: #fdd663;
+  --gem-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+}
+html.zs-light {
+  --gem-bg: #f8fafd;
+  --gem-surface: #ffffff;
+  --gem-surface-2: #f1f3f4;
+  --gem-text: #1f1f1f;
+  --gem-muted: #5f6368;
+  --gem-border: rgba(60, 64, 67, 0.14);
+  --gem-blue: #0b57d0;
+  --gem-blue-strong: #4285f4;
+  --gem-violet: #6750a4;
+  --gem-green: #188038;
+  --gem-red: #c5221f;
+  --gem-yellow: #b06000;
+  --gem-shadow: 0 12px 32px rgba(60, 64, 67, 0.16);
+}
+:root:root #zs-bar,
+:root:root #zs-bar.zs-bar-inline,
+:root:root #zs-menu,
+:root:root #zs-target-menu,
+:root:root .zs-mcp-pop-card,
+:root:root #zs-setup,
+:root:root .zs-shot,
+:root:root .zs-toast,
+:root:root .zs-banner {
+  background: var(--gem-surface);
+  color: var(--gem-text);
+  border: 1px solid var(--gem-border);
+  border-radius: 16px;
+  box-shadow: var(--gem-shadow);
+  backdrop-filter: blur(18px);
+}
+:root:root #zs-bar.zs-bar-inline.zs-bar-inside,
+:root:root #zs-bar.zs-bar-anchored {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--gem-border);
+  border-radius: 0;
+  box-shadow: none;
+}
+:root:root #zs-state,
+:root:root .zs-free,
+:root:root .zs-menu-tag,
+:root:root .zs-sec-label span,
+:root:root .zs-menu-note,
+:root:root .zs-mcp-pop-note,
+:root:root .zs-mcp-row-meta,
+:root:root .zs-site-host,
+:root:root .zs-mcp-url,
+:root:root #zs-setup-tag,
+:root:root #zs-setup-sub,
+:root:root #zs-set-status,
+:root:root #zs-mcp-status { color: var(--gem-muted); opacity: 1; }
+:root:root #zs-state b,
+:root:root .zs-site-go,
+:root:root .zs-site-badge,
+:root:root #zs-setup-logo,
+:root:root .zs-menu-logo,
+:root:root .zs-mcp-pop-head,
+:root:root .zs-shot-ttl { color: var(--gem-blue); }
+:root:root #zs-state.zs-state-warn,
+:root:root #zs-state.zs-state-warn b,
+:root:root .zs-chip.err { color: var(--gem-red); }
+:root:root #zs-bar.tone-active #zs-state b { color: var(--gem-green); }
+:root:root #zs-action,
+:root:root #zs-action[data-kind="start"],
+:root:root #zs-action[data-kind="start-degraded"],
+:root:root #zs-switch,
+:root:root .zs-target-wrap,
+:root:root #zs-remind,
+:root:root #zs-set-save,
+:root:root #zs-mcp-add,
+:root:root #zs-setup-copy,
+:root:root #zs-setup-dismiss,
+:root:root button.zs-site-opt,
+:root:root .zs-mcp-row,
+:root:root .zs-mcp-item {
+  background: var(--gem-surface-2);
+  color: var(--gem-text);
+  border: 1px solid var(--gem-border);
+  box-shadow: none;
+  filter: none;
+}
+:root:root #zs-action[data-kind="start"] {
+  background: linear-gradient(135deg, var(--gem-blue-strong), var(--gem-violet));
+  color: #fff;
+  border: 0;
+  box-shadow: 0 4px 14px rgba(66, 133, 244, 0.28);
+}
+:root:root #zs-action[data-kind="start"]:hover { filter: brightness(1.06); }
+:root:root #zs-action[data-kind="start-degraded"] { background: var(--gem-yellow); color: #202124; border: 0; }
+:root:root #zs-action:disabled { background: var(--gem-surface-2); color: var(--gem-muted); border-color: var(--gem-border); box-shadow: none; opacity: 0.65; }
+:root:root #zs-stop { background: var(--gem-red); color: #fff; border: 0; border-radius: 18px; box-shadow: none; }
+:root:root #zs-stop:hover { filter: brightness(1.08); }
+:root:root #zs-stop[data-state="stopping"],
+:root:root #zs-stop[data-state="stopping"]:hover { background: var(--gem-surface-2); color: var(--gem-muted); opacity: 0.7; }
+:root:root #zs-switch:hover,
+:root:root .zs-target-wrap:hover,
+:root:root #zs-set-save:hover,
+:root:root #zs-mcp-add:hover,
+:root:root #zs-setup-copy:hover,
+:root:root #zs-setup-dismiss:hover,
+:root:root button.zs-site-opt:hover,
+:root:root .zs-mcp-row:hover { background: rgba(66, 133, 244, 0.12); color: var(--gem-blue); border-color: rgba(66, 133, 244, 0.35); }
+:root:root #zs-target option { color: var(--gem-text); background: var(--gem-surface); }
+:root:root .zs-target-cur { background: rgba(66, 133, 244, 0.14); color: var(--gem-blue); }
+:root:root #zs-target-btn,
+:root:root #zs-target,
+:root:root #zs-switch,
+:root:root .zs-target-wrap { color: var(--gem-text); }
+:root:root #zs-dot { background: linear-gradient(135deg, var(--gem-blue-strong), var(--gem-violet)); color: #fff; border: 0; box-shadow: 0 8px 22px rgba(66, 133, 244, 0.38); }
+:root:root #zs-dot:hover { transform: scale(1.05); box-shadow: 0 10px 26px rgba(66, 133, 244, 0.48); }
+:root:root #zs-bar-hide:hover { background: var(--gem-surface-2); }
+:root:root #zs-unstable { background: var(--gem-surface); color: var(--gem-yellow); border: 1px solid var(--gem-border); box-shadow: var(--gem-shadow); }
+:root:root .zs-menu-head,
+:root:root .zs-mcp-pop-head,
+:root:root #zs-setup-head,
+:root:root .zs-shot-hdr,
+:root:root .zs-menu-sec + .zs-menu-sec,
+:root:root #zs-setup-steps li + li { border-color: var(--gem-border); }
+:root:root .zs-menu-logo,
+:root:root .zs-mcp-pop-head,
+:root:root .zs-site-name > span:first-child,
+:root:root .zs-mcp-row-name,
+:root:root .zs-mcp-name,
+:root:root .zs-site-opt,
+:root:root #zs-setup-steps li,
+:root:root .zs-chip-tx,
+:root:root .zs-chip-cv,
+:root:root .zs-chip-dt { color: var(--gem-text); }
+:root:root .zs-site-badge { color: var(--gem-blue); background: var(--gem-surface-2); border: 1px solid var(--gem-border); }
+:root:root .zs-gear,
+:root:root .zs-mcp-pop-close,
+:root:root .zs-shot-x,
+:root:root .zs-mcp-remove { color: var(--gem-muted); }
+:root:root .zs-gear:hover,
+:root:root .zs-mcp-pop-close:hover,
+:root:root .zs-shot-x:hover,
+:root:root .zs-mcp-remove:hover { background: var(--gem-surface-2); color: var(--gem-blue); }
+:root:root #zs-mcp-pop { background: rgba(11, 13, 18, 0.58); }
+html.zs-light #zs-mcp-pop { background: rgba(32, 33, 36, 0.32); }
+:root:root #zs-set-text,
+:root:root .zs-mcp-field,
+:root:root .zs-setup-copy-row input { background: var(--gem-surface-2); color: var(--gem-text); border: 1px solid var(--gem-border); border-radius: 10px; box-shadow: none; }
+:root:root #zs-set-text:focus,
+:root:root .zs-mcp-field:focus { border-color: var(--gem-blue); outline: 2px solid rgba(66, 133, 244, 0.22); }
+:root:root .zs-mcp-toggle { background: var(--gem-surface-2); border: 1px solid var(--gem-border); box-shadow: none; }
+:root:root .zs-mcp-toggle::after { background: var(--gem-muted); box-shadow: none; }
+:root:root .zs-mcp-check:checked + .zs-mcp-toggle { background: var(--gem-blue-strong); border-color: var(--gem-blue-strong); }
+:root:root .zs-mcp-check:checked + .zs-mcp-toggle::after { background: #fff; }
+:root:root .zs-mcp-check:focus-visible + .zs-mcp-toggle { outline: 2px solid var(--gem-blue); }
+:root:root .zs-mcp-pop-card #zs-bg-sessions { accent-color: var(--gem-blue-strong); }
+:root:root .zs-mcp-item,
+:root:root .zs-mcp-item-primary,
+:root:root .zs-chip,
+:root:root .zs-chip-body { background: var(--gem-surface-2); color: var(--gem-text); border: 1px solid var(--gem-border); box-shadow: none; }
+:root:root .zs-chip.done { --cat: var(--gem-green); }
+:root:root .zs-chip.err { --cat: var(--gem-red); border-color: rgba(242, 139, 130, 0.42); }
+:root:root .zs-chip.run { background-image: linear-gradient(90deg, transparent 0%, rgba(66, 133, 244, 0.16) 50%, transparent 100%); }
+:root:root .zs-chip-body pre { color: var(--gem-text); }
+:root:root .zs-spin,
+:root:root .zs-mcp-spin { border-color: var(--gem-border); border-top-color: var(--gem-blue); }
+:root:root #zs-setup-steps code,
+:root:root .zs-mcp-sep { background: var(--gem-surface-2); color: var(--gem-text); border-color: var(--gem-border); }
+:root:root .zs-banner.limit,
+:root:root .zs-banner.warn { border-left: 1px solid var(--gem-yellow); }
+:root:root .zs-banner-acts button { background: var(--gem-surface-2); color: var(--gem-text); border: 1px solid var(--gem-border); box-shadow: none; }
+:root:root .zs-banner-acts button:hover { background: rgba(66, 133, 244, 0.12); color: var(--gem-blue); }
